@@ -70,14 +70,6 @@ I'm a **Statistics & Computer Science student** at Central University of Rajasth
 - 📧 **Email**: [0786suhanisoni@gmail.com](mailto:0786suhanisoni@gmail.com)
 - 🐱 **GitHub**: [@suhanisonii](https://github.com/suhanisonii)
 
-## 🎯 2025-2026 Goals
-
-- 🔍 Build 2-3 strong portfolio projects showcasing ML and statistical analysis
-- 📚 Complete Google Data Analytics or IBM Data Science Professional Certificate
-- 🏅 Participate in Kaggle competitions and earn medals
-- 💼 Secure a Data Science/Analytics internship
-- 🌟 Contribute to open-source projects
-
 ---
 
 <div align="center">
