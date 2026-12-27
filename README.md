@@ -5,13 +5,13 @@
 
 ## 👩‍💻 About Me
 
-I'm a **Statistics & Computer Science student** at Central University of Rajasthan, passionate about **Data Science**, **Machine Learning**, and **Statistical Modeling**. Currently pursuing an Integrated M.Sc. in Statistics (5-Year Program) with a focus on applying statistical techniques to solve real-world problems.
+I'm a **Statistics student** at Central University of Rajasthan, passionate about **Data Science**, **Statistical Analysis**, and **Statistical Modeling**. Currently pursuing an Integrated M.Sc. in Statistics (5-Year Program) with a focus on applying statistical techniques to solve real-world problems.
 
-- 🎓 **Education**: Integrated M.Sc. Statistics | SGPA: 8.33/10
-- 📊 **Interests**: Data Analytics, Machine Learning, Time Series Analysis, Statistical Inference
-- 🌱 **Currently Learning**: Advanced Python, SQL, Deep Learning (LSTM), Feature Engineering
+- 🎓 **Education**: Integrated M.Sc. Statistics | CGPA: 7.67/10
+- 📊 **Interests**: Data Analytics, Distribution Theory and Reliability, Time Series Analysis, Statistical Inference
+- 🌱 **Currently Learning**: Advanced Python,R Programming, Deep Learning (LSTM), Feature Engineering
 - 🏆 **Recent Achievement**: Winner of AnalytiX 2025 DataOps Showdown Competition
-- 💼 **Looking For**: Data Science/Analytics Internship Opportunities (2026)
+- 💼 **Looking For**: Data Science/Analytics Internship Opportunities (2027)
 
 ## 🛠️ Technical Skills
 
@@ -62,7 +62,6 @@ I'm a **Statistics & Computer Science student** at Central University of Rajasth
 - 🏆 **AnalytiX 2025 Competition Winner** - DataOps Showdown
 - 👥 **Department Representative** - Student Council, Central University of Rajasthan
 - 🎤 **Conference Anchor** - National Conference on Time Series Analytics
-- 📚 **Class Representative** - Academic year leadership role
 
 ## 📫 Connect With Me
 
