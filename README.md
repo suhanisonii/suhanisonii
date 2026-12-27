@@ -9,10 +9,9 @@ I'm a **Statistics student** at Central University of Rajasthan, passionate abou
 
 - 🎓 **Education**: Integrated M.Sc. Statistics | CGPA: 7.67/10
 - 📊 **Interests**: Data Analytics, Distribution Theory and Reliability, Time Series Analysis, Statistical Inference
-- 🌱 **Currently Learning**: Advanced Python,R Programming, Deep Learning (LSTM), Feature Engineering
+- 🌱 **Currently Learning**: Statistical Computing in R and Python, Survival Analysis, Statistical Modelling, and Research Methodology
 - 🏆 **Recent Achievement**: Winner of AnalytiX 2025 DataOps Showdown Competition
-- 💼 **Looking For**: Data Science/Analytics Internship Opportunities (2027)
-
+- 💼 **Looking For**: Research Internship Opportunities in Statistics, Statistical Data Analysis(2027).
 ## 🛠️ Technical Skills
 
 ### Programming Languages
@@ -22,15 +21,12 @@ I'm a **Statistics student** at Central University of Rajasthan, passionate abou
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 
 ### Libraries & Frameworks
-- **Data Analysis**: Pandas, NumPy
+- **Data Analysis**: Pandas, NumPy, MS Excel  
 - **Visualization**: ggplot2, Matplotlib, Seaborn
-- **Machine Learning**: Scikit-learn, TensorFlow/Keras
-- **Statistical Modeling**: Survival, Ggsurvfit
+- **Statistical Modeling**: Survival, Ggsurvfit, etc.
 
 ### Tools & Platforms
-- **IDE**: RStudio, Jupyter Notebook, VS Code
-- **Version Control**: Git, GitHub
-- **Other**: MS Excel, LaTeX
+RStudio, Jupyter, Git, GitHub, LaTeX
 
 ## 🚀 Featured Projects
 
@@ -38,10 +34,12 @@ I'm a **Statistics student** at Central University of Rajasthan, passionate abou
 **Machine Learning Competition Winner** | *September 2025*
 
 - 🎯 Classified 4,981 agricultural enterprises into financial risk categories (Low, Medium, High)
-- 🏆 Achieved **98.80% accuracy** using STOA-Att-LSTM architecture
-- 📈 Outperformed baseline Random Forest model by **11.64%**
-- 🔧 Engineered 7 domain-specific features combining financial ratios and climate indicators
-- 📊 Comprehensive EDA, statistical validation, and model comparison (Random Forest, XGBoost, LSTM)
+- 🏆 Achieved 98.99% accuracy using the STOA-Att-LSTM model
+- 📈 Improved accuracy by 11.83 percentage points over the baseline Random Forest model (87.16%).
+- 🔧 Engineered 7 domain-specific features using financial ratios and climate indicators.
+- 📊 Conducted exploratory data analysis, statistical analysis, feature engineering, and comparative model evaluation.
+
+**My Contributions**: Data cleaning and preprocessing, exploratory data analysis, feature engineering, statistical analysis, data visualization, presentation, and competition report writing.
 - **Tech Stack**: Python, TensorFlow/Keras, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
 
 ---
